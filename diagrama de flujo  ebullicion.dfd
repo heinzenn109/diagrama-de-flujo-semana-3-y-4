@@ -1,0 +1,46 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+40
+'ingrese la temperatura en centigrados '
+5
+1
+1
+a
+6
+1
+1
+b
+7
+(a*9/5)
+4
+1
+31
+'b', 'son los grados farenheid'
+7
+0
+1
+5
+b>212
+6
+1
+1
+c
+5
+212-b
+4
+1
+18
+b,'le falta poco '
+13
+4
+1
+23
+b,'si esta en el punto'
+13
+1
